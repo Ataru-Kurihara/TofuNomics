@@ -122,7 +122,7 @@ public class TradeCommand implements CommandExecutor, TabCompleter {
                              history.getPlayerJobLevel()) : "";
             
             String currencySymbol = configManager.getCurrencySymbol();
-            player.sendMessage(String.format("%s%s %sx%d §f→ §a%.2f %s%s", 
+            player.sendMessage(String.format("%s%s %sx%d §f» §a%.2f %s%s", 
                 ChatColor.YELLOW, dateStr, itemName, history.getItemAmount(),
                 history.getTotalPrice(), currencySymbol, jobInfo));
             

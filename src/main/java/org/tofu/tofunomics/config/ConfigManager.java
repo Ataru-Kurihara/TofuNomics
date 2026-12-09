@@ -1979,7 +1979,7 @@ public class ConfigManager {
      * スコアボードタイトルを取得
      */
     public String getScoreboardTitle() {
-        return (String) getCachedValue("scoreboard.title", "&6&l★ &eTofuNomics &6&l★");
+        return (String) getCachedValue("scoreboard.title", "&6&l＊ &eTofuNomics &6&l＊");
     }
     
     /**
@@ -2027,7 +2027,7 @@ public class ConfigManager {
      * （%percent%=経験値上昇割合, %seconds%=残り秒 を置換）。マッチ有効時のみ使用。
      */
     public String getJobBossBarFoodBuffSuffix() {
-        return (String) getCachedValue("scoreboard.job_bossbar.food_buff_suffix", " &b⚡+%percent%% &7(残り%seconds%秒)");
+        return (String) getCachedValue("scoreboard.job_bossbar.food_buff_suffix", " &b+%percent%% &7(残り%seconds%秒)");
     }
 
     /**
@@ -2166,7 +2166,7 @@ public class ConfigManager {
      */
     public String getTimeAnnouncementTradingOpenMessage() {
         return ChatColor.translateAlternateColorCodes('&',
-            config.getString("time_announcement.messages.trading_open", "&a🌅 &6[お知らせ] &aおはようございます！取引所が開店しました"));
+            config.getString("time_announcement.messages.trading_open", "&a&6[お知らせ] &aおはようございます！取引所が開店しました"));
     }
     
     /**
@@ -2174,7 +2174,7 @@ public class ConfigManager {
      */
     public String getTimeAnnouncementTradingCloseMessage() {
         return ChatColor.translateAlternateColorCodes('&',
-            config.getString("time_announcement.messages.trading_close", "&c🌙 &6[お知らせ] &c取引所は閉店しました"));
+            config.getString("time_announcement.messages.trading_close", "&c&6[お知らせ] &c取引所は閉店しました"));
     }
     
     /**
@@ -2182,7 +2182,7 @@ public class ConfigManager {
      */
     public String getTimeAnnouncementTradingCloseWarningMessage() {
         return ChatColor.translateAlternateColorCodes('&',
-            config.getString("time_announcement.messages.trading_close_warning", "&e⚠ &6[お知らせ] &e取引所は1時間後に閉店します"));
+            config.getString("time_announcement.messages.trading_close_warning", "&e※ &6[お知らせ] &e取引所は1時間後に閉店します"));
     }
     
     /**
@@ -2244,7 +2244,7 @@ public class ConfigManager {
      */
     public String getClockItemActionBarFormat() {
         return ChatColor.translateAlternateColorCodes('&',
-            config.getString("clock_item.action_bar.format", "&e⏰ %time% &7| %trading_status% %time_until%"));
+            config.getString("clock_item.action_bar.format", "&e%time% &7| %trading_status% %time_until%"));
     }
     
     /**
@@ -2252,7 +2252,7 @@ public class ConfigManager {
      */
     public String getClockItemActionBarStatusOpen() {
         return ChatColor.translateAlternateColorCodes('&',
-            config.getString("clock_item.action_bar.status_open", "&a💼 営業中"));
+            config.getString("clock_item.action_bar.status_open", "&a営業中"));
     }
     
     /**
@@ -2260,7 +2260,7 @@ public class ConfigManager {
      */
     public String getClockItemActionBarStatusClosed() {
         return ChatColor.translateAlternateColorCodes('&',
-            config.getString("clock_item.action_bar.status_closed", "&c💼 閉店中"));
+            config.getString("clock_item.action_bar.status_closed", "&c閉店中"));
     }
     
     /**
@@ -3142,12 +3142,12 @@ public class ConfigManager {
             // ウェルカムメッセージ設定を確保
             ensureConfigListPath("player_join.welcome_messages", 
                 java.util.Arrays.asList(
-                    "&6▬▬▬▬▬▬▬▬ ようこそ TofuNomicsワールドへ! ▬▬▬▬▬▬▬▬",
+                    "&6―――――――― ようこそ TofuNomicsワールドへ! ――――――――",
                     "&e%player%さん、TofuNomicsワールドにようこそ！",
                     "&fこのワールドでは職業に就いて経済活動を楽しむことができます。",
                     "&a初期残高として &f%starting_balance%%currency% &aを受け取りました。",
                     "&b職業システムを活用して、豊かな経済生活を送りましょう！",
-                    "&6▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+                    "&6――――――――――――――――――――――――――――――――――"
                 ));
             
             // ウェルカムタイトル設定を確保
@@ -3168,7 +3168,7 @@ public class ConfigManager {
             
             // 復帰プレイヤー設定を確保
             ensureConfigPath("player_join.welcome_back_message.enabled", true);
-            ensureConfigPath("player_join.welcome_back_message.message", "&6★ おかえりなさい、%player%さん！");
+            ensureConfigPath("player_join.welcome_back_message.message", "&6＊ おかえりなさい、%player%さん！");
             ensureConfigPath("player_join.welcome_back_message.days_threshold", 7);
             
             plugin.getLogger().info("player_join設定の確認・初期化が完了しました");
@@ -3558,7 +3558,7 @@ public class ConfigManager {
      */
     public String getFirstAcquisitionMessage() {
         return config.getString("first_acquisition_bonus.message",
-            "&6&l✦ 初めての入手！ &r&a職業経験値 &e×%multiplier% &aボーナス獲得！");
+            "&6&l＊ 初めての入手！ &r&a職業経験値 &e×%multiplier% &aボーナス獲得！");
     }
 
     // ===== 食事による職業経験値ブーストバフ（food_buff）=====

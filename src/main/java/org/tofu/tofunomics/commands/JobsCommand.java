@@ -135,8 +135,8 @@ public class JobsCommand implements CommandExecutor, TabCompleter {
                 }
 
                 String label = advanced
-                    ? "&6▶ ★[上級] " + displayName + " &7(" + jobName + ")  "
-                    : "&e▶ " + displayName + " &7(" + jobName + ")  ";
+                    ? "&6» ＊[上級] " + displayName + " &7(" + jobName + ")  "
+                    : "&e» " + displayName + " &7(" + jobName + ")  ";
 
                 org.tofu.tofunomics.util.RichMessageBuilder builder =
                     org.tofu.tofunomics.util.RichMessageBuilder.create()
@@ -157,10 +157,10 @@ public class JobsCommand implements CommandExecutor, TabCompleter {
                 builder.sendTo(player);
             } else {
                 if (advanced) {
-                    player.sendMessage(ChatColor.GOLD + "▶ ★[上級] " + displayName + ChatColor.GRAY + " (" + jobName + ")");
+                    player.sendMessage(ChatColor.GOLD + "» ＊[上級] " + displayName + ChatColor.GRAY + " (" + jobName + ")");
                     player.sendMessage(ChatColor.GOLD + "  【上級職業】");
                 } else {
-                    player.sendMessage(ChatColor.YELLOW + "▶ " + displayName + ChatColor.GRAY + " (" + jobName + ")");
+                    player.sendMessage(ChatColor.YELLOW + "» " + displayName + ChatColor.GRAY + " (" + jobName + ")");
                 }
                 if (description != null && !description.isEmpty()) {
                     player.sendMessage(ChatColor.WHITE + "  " + description);
@@ -174,11 +174,11 @@ public class JobsCommand implements CommandExecutor, TabCompleter {
                         int currentLevel = playerJob.getLevel();
                         String expRatio = experienceManager.getExperienceRatioText(playerJob, jobName);
 
-                        player.sendMessage(ChatColor.GREEN + "  ★ 現在就職中 - レベル " + currentLevel +
+                        player.sendMessage(ChatColor.GREEN + "  ＊ 現在就職中 - レベル " + currentLevel +
                                          " (経験値: " + expRatio + ")");
                     }
                 } else if (advancedLocked) {
-                    player.sendMessage(ChatColor.RED + "  ✖ 未解禁 - いずれかの職業でLv50到達後に就職できます");
+                    player.sendMessage(ChatColor.RED + "  × 未解禁 - いずれかの職業でLv50到達後に就職できます");
                 }
                 player.sendMessage("");
             }

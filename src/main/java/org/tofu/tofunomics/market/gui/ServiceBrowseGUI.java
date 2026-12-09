@@ -133,7 +133,7 @@ public class ServiceBrowseGUI {
             boolean selected = category == current;
             gui.setItem(i, MarketGUIUtil.createButton(
                     category.getIcon(),
-                    (selected ? "§a§l▶ " : "§f") + category.getDisplayName(),
+                    (selected ? "§a§l» " : "§f") + category.getDisplayName(),
                     Arrays.asList(
                             selected ? "§a選択中" : "§7クリックで絞り込み"
                     )));

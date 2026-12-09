@@ -178,10 +178,10 @@ public class BankGUI implements Listener {
         int nuggetsPerIngot = itemManager.getNuggetsPerIngot();
         ItemStack coinToGoldItem = createGUIItem(
             Material.GOLD_NUGGET,
-            "§6TofuCoin → TofuGold",
+            "§6TofuCoin » TofuGold",
             Arrays.asList(
                 "§7TofuCoinをTofuGoldに換金します",
-                "§eTofuCoin " + nuggetsPerIngot + " 枚 §7→ §6TofuGold 1 個",
+                "§eTofuCoin " + nuggetsPerIngot + " 枚 §7» §6TofuGold 1 個",
                 "§7クリックして換金"
             )
         );
@@ -190,10 +190,10 @@ public class BankGUI implements Listener {
         // 換金ボタン（TofuGold → TofuCoin）
         ItemStack goldToCoinItem = createGUIItem(
             Material.GOLD_INGOT,
-            "§6TofuGold → TofuCoin",
+            "§6TofuGold » TofuCoin",
             Arrays.asList(
                 "§7TofuGoldをTofuCoinに換金します",
-                "§6TofuGold 1 個 §7→ §eTofuCoin " + nuggetsPerIngot + " 枚",
+                "§6TofuGold 1 個 §7» §eTofuCoin " + nuggetsPerIngot + " 枚",
                 "§7クリックして換金"
             )
         );

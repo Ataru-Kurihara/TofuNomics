@@ -354,7 +354,7 @@ public class TradingGUI implements Listener {
             ItemStack prevPage = createGUIItem(
                 Material.ARROW,
                 "§a前のページ",
-                Arrays.asList("§7ページ " + (session.getCurrentPage() + 1) + " → " + session.getCurrentPage())
+                Arrays.asList("§7ページ " + (session.getCurrentPage() + 1) + " » " + session.getCurrentPage())
             );
             gui.setItem(48, prevPage);
         }
@@ -363,7 +363,7 @@ public class TradingGUI implements Listener {
             ItemStack nextPage = createGUIItem(
                 Material.ARROW,
                 "§a次のページ",
-                Arrays.asList("§7ページ " + (session.getCurrentPage() + 1) + " → " + (session.getCurrentPage() + 2))
+                Arrays.asList("§7ページ " + (session.getCurrentPage() + 1) + " » " + (session.getCurrentPage() + 2))
             );
             gui.setItem(50, nextPage);
         }
@@ -567,7 +567,7 @@ public class TradingGUI implements Listener {
         lore.add("§f今の個数: §a" + quantityLabel(mode, tier));
         lore.add("");
         for (int t = 0; t < QUANTITY_TIERS; t++) {
-            lore.add((t == tier ? "§a▶ " : "§7  ") + quantityLabel(mode, t));
+            lore.add((t == tier ? "§a» " : "§7  ") + quantityLabel(mode, t));
         }
         lore.add("");
         lore.add("§eクリックで切り替え");

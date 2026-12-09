@@ -241,7 +241,7 @@ public class TradeChestListener implements Listener {
         
         for (TradeTransaction transaction : transactions) {
             String itemName = getItemDisplayName(transaction.getMaterial());
-            String message = String.format("%s%s x%d §f→ §a%.2f金塊", 
+            String message = String.format("%s%s x%d §f» §a%.2f金塊", 
                 ChatColor.YELLOW, itemName, transaction.getAmount(), 
                 transaction.getResult().getTotalPrice());
             

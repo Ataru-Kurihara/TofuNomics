@@ -152,16 +152,16 @@ public class QuestGUI implements Listener {
         lore.add("");
         if (accepted) {
             if (held >= def.getRequiredAmount()) {
-                lore.add("§a▶ 受注中 - クリックで納品！");
+                lore.add("§a» 受注中 - クリックで納品！");
             } else {
-                lore.add("§e▶ 受注中 - アイテムを集めよう");
+                lore.add("§e» 受注中 - アイテムを集めよう");
             }
         } else if (cooldownRemaining > 0) {
-            lore.add("§c✖ 再受注まであと " + questNPCManager.formatRemaining(cooldownRemaining));
+            lore.add("§c× 再受注まであと " + questNPCManager.formatRemaining(cooldownRemaining));
         } else if (acceptedCount >= maxQuests) {
-            lore.add("§c✖ 受注枠が上限です（他のクエストを納品/整理してください）");
+            lore.add("§c× 受注枠が上限です（他のクエストを納品/整理してください）");
         } else {
-            lore.add("§b▶ クリックで受注");
+            lore.add("§b» クリックで受注");
         }
 
         String prefix = accepted ? "§a[受注中] " : "§f";

@@ -49,20 +49,20 @@ public class CityMapCommand implements CommandExecutor {
             Bukkit.dispatchCommand(Bukkit.getConsoleSender(), givemapCommand);
             
             // 成功メッセージ
-            player.sendMessage("§6━━━━━━━━━━━━━━━━━━━━━━");
+            player.sendMessage("§6――――――――――――――――――――――");
             player.sendMessage("§6§l  " + configManager.getCityMapTitle());
-            player.sendMessage("§6━━━━━━━━━━━━━━━━━━━━━━");
+            player.sendMessage("§6――――――――――――――――――――――");
             player.sendMessage("");
-            player.sendMessage("§a✓ 中心都市の案内地図を入手しました！");
+            player.sendMessage("§a〇 中心都市の案内地図を入手しました！");
             player.sendMessage("§7  インベントリを確認してください");
             player.sendMessage("");
             player.sendMessage("§e§l主要施設:");
-            player.sendMessage("§7  - §b🏛️ 銀行§7: お金の預け入れ・引き出し");
-            player.sendMessage("§7  - §b🏪 取引所§7: アイテムの売買");
-            player.sendMessage("§7  - §b🍖 食料店§7: 食料の購入");
-            player.sendMessage("§7  - §b🏘️ 商店街§7: プレイヤー間取引");
+            player.sendMessage("§7  - §b銀行§7: お金の預け入れ・引き出し");
+            player.sendMessage("§7  - §b取引所§7: アイテムの売買");
+            player.sendMessage("§7  - §b食料店§7: 食料の購入");
+            player.sendMessage("§7  - §b商店街§7: プレイヤー間取引");
             player.sendMessage("");
-            player.sendMessage("§6━━━━━━━━━━━━━━━━━━━━━━");
+            player.sendMessage("§6――――――――――――――――――――――");
             
         } catch (Exception e) {
             player.sendMessage("§c地図の配布に失敗しました。");

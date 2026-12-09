@@ -196,7 +196,7 @@ public class BrewingEventHandler {
         if (job.getLevel() >= 10) {
             // ダブル醸造スキル（10%の確率で醸造物が倍になる）
             if (Math.random() < 0.10) {
-                player.sendMessage(ChatColor.GOLD + "⚗ ダブル醸造スキル発動！追加のポーションを獲得しました！");
+                player.sendMessage(ChatColor.GOLD + "ダブル醸造スキル発動！追加のポーションを獲得しました！");
                 // 実際のアイテム付与はメインスレッドで行う必要がある
                 Bukkit.getScheduler().runTask(configManager.getPlugin(), () -> {
                     giveExtraPotions(player);
@@ -207,7 +207,7 @@ public class BrewingEventHandler {
         if (job.getLevel() >= 25) {
             // 完璧な醸造スキル（ポーション効果時間延長）
             if (Math.random() < 0.15) {
-                player.sendMessage(ChatColor.GOLD + "⚗ 完璧な醸造！ポーション効果が強化されました！");
+                player.sendMessage(ChatColor.GOLD + "完璧な醸造！ポーション効果が強化されました！");
             }
         }
     }

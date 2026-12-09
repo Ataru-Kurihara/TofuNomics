@@ -115,10 +115,10 @@ public class BossBarManager implements Listener {
         BossBar bar = getOrCreate(player);
         if (open) {
             bar.setColor(BarColor.GREEN);
-            bar.setTitle(color("&a&l💼 営業中 &f— 閉店まであと " + formatRemain(remainingRealSec)));
+            bar.setTitle(color("&a&l営業中 &f— 閉店まであと " + formatRemain(remainingRealSec)));
         } else {
             bar.setColor(BarColor.RED);
-            bar.setTitle(color("&c&l🔒 閉店中 &f— 開店まであと " + formatRemain(remainingRealSec)));
+            bar.setTitle(color("&c&l閉店中 &f— 開店まであと " + formatRemain(remainingRealSec)));
         }
         bar.setProgress(progress);
 

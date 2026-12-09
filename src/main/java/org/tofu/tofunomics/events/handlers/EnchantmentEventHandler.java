@@ -86,7 +86,7 @@ public class EnchantmentEventHandler {
             event.setExpLevelCost(newCost);
             
             if (reduction > 0) {
-                player.sendMessage(ChatColor.LIGHT_PURPLE + "✦ 魔術師特典: 経験値コストが" + 
+                player.sendMessage(ChatColor.LIGHT_PURPLE + "＊ 魔術師特典: 経験値コストが" + 
                                  reduction + "レベル削減されました！");
             }
         }
@@ -94,19 +94,19 @@ public class EnchantmentEventHandler {
         // レベル25以上：追加エンチャントチャンス
         if (level >= 25 && random.nextDouble() < 0.2) { // 20%の確率
             addBonusEnchantment(event);
-            player.sendMessage(ChatColor.GOLD + "✦ ボーナスエンチャント！追加の魔法効果を付与しました！");
+            player.sendMessage(ChatColor.GOLD + "＊ ボーナスエンチャント！追加の魔法効果を付与しました！");
         }
         
         // レベル50以上：超越エンチャント
         if (level >= 50 && random.nextDouble() < 0.1) { // 10%の確率
             upgradeEnchantments(event);
-            player.sendMessage(ChatColor.GOLD + "✦ 超越エンチャント！全ての魔法効果が強化されました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 超越エンチャント！全ての魔法効果が強化されました！");
         }
         
         // レベル75以上：ラピスラズリ消費削減
         if (level >= 75) {
             // ラピスラズリの一部を返却（実装は複雑なため簡略化）
-            player.sendMessage(ChatColor.AQUA + "✦ 達人の技: ラピスラズリ消費が軽減されました");
+            player.sendMessage(ChatColor.AQUA + "＊ 達人の技: ラピスラズリ消費が軽減されました");
         }
     }
     
@@ -185,11 +185,11 @@ public class EnchantmentEventHandler {
     private void displayEnchantmentResult(Player player, ItemStack item, int enchantCount) {
         String itemName = item.getType().name().toLowerCase().replace("_", " ");
         
-        player.sendMessage(ChatColor.LIGHT_PURPLE + "═══════════════════════════");
-        player.sendMessage(ChatColor.GOLD + "✦ エンチャント成功！");
+        player.sendMessage(ChatColor.LIGHT_PURPLE + "―――――――――――――――――――――――――――");
+        player.sendMessage(ChatColor.GOLD + "＊ エンチャント成功！");
         player.sendMessage(ChatColor.YELLOW + "アイテム: " + ChatColor.WHITE + itemName);
         player.sendMessage(ChatColor.YELLOW + "付与効果数: " + ChatColor.WHITE + enchantCount);
-        player.sendMessage(ChatColor.LIGHT_PURPLE + "═══════════════════════════");
+        player.sendMessage(ChatColor.LIGHT_PURPLE + "―――――――――――――――――――――――――――");
     }
     
     /**

@@ -205,7 +205,7 @@ public class GrowthEventHandler {
         // レベル20以上：連鎖成長
         if (level >= 20 && Math.random() < 0.15) { // 15%の確率
             triggerChainGrowth(location, reward);
-            player.sendMessage(ChatColor.GOLD + "✦ 連鎖成長！周囲の作物も成長しました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 連鎖成長！周囲の作物も成長しました！");
         }
         
         // レベル35以上：豊作の恵み（収入システムは無効化）
@@ -215,7 +215,7 @@ public class GrowthEventHandler {
             // 追加報酬を付与
             asyncUpdater.updatePlayerBalance(player.getUniqueId().toString(), 
                                            reward.getIncome() * 0.5, "豊作ボーナス");
-            player.sendMessage(ChatColor.GOLD + "✦ 豊作の恵み！追加収入を獲得しました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 豊作の恵み！追加収入を獲得しました！");
         }
         */
         
@@ -223,7 +223,7 @@ public class GrowthEventHandler {
         if (level >= 50 && Math.random() < 0.05) { // 5%の確率
             // 周囲の作物の成長を促進
             accelerateNearbyGrowth(location);
-            player.sendMessage(ChatColor.GOLD + "✦ 生命の祝福！周囲の作物の成長が加速されました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 生命の祝福！周囲の作物の成長が加速されました！");
         }
     }
     

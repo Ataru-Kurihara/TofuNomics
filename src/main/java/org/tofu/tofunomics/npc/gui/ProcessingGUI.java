@@ -134,7 +134,7 @@ public class ProcessingGUI implements Listener {
         } else {
             lore.add("§e加工料金: §f" + String.format("%.0f", feePerLog) + "G/個");
         }
-        lore.add("§7原木1個 → 板材4個");
+        lore.add("§7原木1個 » 板材4個");
         
         ItemStack balanceItem = createGUIItem(
             Material.GOLD_INGOT,
@@ -311,7 +311,7 @@ public class ProcessingGUI implements Listener {
         List<String> lore = new ArrayList<>();
         
         lore.add("§f所持数: §e" + amount + "個");
-        lore.add("§7↓");
+        lore.add("§7»");
         lore.add("§f板材: §a" + (amount * processingNPCManager.getPlanksPerLog()) + "個");
         
         boolean isWoodcutter = isWoodcutter(player);
@@ -501,7 +501,7 @@ public class ProcessingGUI implements Listener {
                 
                 if (result.isSuccess()) {
                     p.sendMessage(result.getMessage());
-                    p.sendMessage("§a原木 " + result.getLogsProcessed() + "個 → 板材 " + result.getPlanksCreated() + "個");
+                    p.sendMessage("§a原木 " + result.getLogsProcessed() + "個 » 板材 " + result.getPlanksCreated() + "個");
                 } else {
                     p.sendMessage("§c" + result.getMessage());
                 }
@@ -537,7 +537,7 @@ public class ProcessingGUI implements Listener {
         
         if (result.isSuccess()) {
             player.sendMessage(result.getMessage());
-            player.sendMessage("§a原木 " + result.getLogsProcessed() + "個 → 板材 " + result.getPlanksCreated() + "個");
+            player.sendMessage("§a原木 " + result.getLogsProcessed() + "個 » 板材 " + result.getPlanksCreated() + "個");
             
             // GUIを閉じる
             player.closeInventory();

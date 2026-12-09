@@ -133,11 +133,11 @@ public class BalanceTopCommand implements CommandExecutor {
     private String getRankText(int rank) {
         switch (rank) {
             case 1:
-                return "🥇 1位";
+                return "1位";
             case 2:
-                return "🥈 2位";
+                return "2位";
             case 3:
-                return "🥉 3位";
+                return "3位";
             default:
                 return rank + "位";
         }

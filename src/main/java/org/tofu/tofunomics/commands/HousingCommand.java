@@ -1192,7 +1192,7 @@ public class HousingCommand implements CommandExecutor, TabCompleter {
         sender.sendMessage("§e/housing admin quickregister [--name <名>] [--rent <日額>] §7- クイック登録(連番自動命名)");
         sender.sendMessage("§e/housing admin import <ファイル名.yml> [--confirm] §7- ファイルから一括登録");
         sender.sendMessage("§e/housing admin gui §7- 物件登録GUIを開く");
-        sender.sendMessage("§e/housing admin manage §7- 物件管理GUI(一覧→編集)を開く");
+        sender.sendMessage("§e/housing admin manage §7- 物件管理GUI(一覧»編集)を開く");
         sender.sendMessage("§e/housing admin checkregion [領域名] §7- WGリージョンの確認");
         sender.sendMessage("§e/housing admin list §7- 全物件一覧");
         sender.sendMessage("§e/housing admin setrent <ID> <日額> §7- 賃料変更");

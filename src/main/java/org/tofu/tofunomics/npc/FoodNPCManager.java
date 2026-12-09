@@ -383,7 +383,7 @@ public class FoodNPCManager {
         }
         
         player.sendMessage("§e手に持ったアイテムと同じものを右クリックで購入できます");
-        player.sendMessage("§7例: パンを持ってNPCを右クリック→パンを購入");
+        player.sendMessage("§7例: パンを持ってNPCを右クリック»パンを購入");
     }
     
     /**
