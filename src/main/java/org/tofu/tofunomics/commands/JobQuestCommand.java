@@ -40,10 +40,10 @@ public class JobQuestCommand implements CommandExecutor {
      */
     static List<String> guidanceLines() {
         return Arrays.asList(
-                ChatColor.GOLD + "▬▬▬▬▬▬ クエストの受け方 ▬▬▬▬▬▬",
+                ChatColor.GOLD + "―――――― クエストの受け方 ――――――",
                 ChatColor.WHITE + "クエストは、街の" + ChatColor.AQUA + "「依頼受付所」" + ChatColor.WHITE + "で受けられます。",
                 ChatColor.GRAY + "依頼受付所の人を右クリックすると、受けられる依頼の一覧が開きます。",
                 ChatColor.GRAY + "（/quest コマンドでのクエストは終了しました）",
-                ChatColor.GOLD + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
+                ChatColor.GOLD + "――――――――――――――――――――――――――");
     }
 }

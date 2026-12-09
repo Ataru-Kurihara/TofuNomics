@@ -1010,7 +1010,7 @@ public class NPCCommand implements CommandExecutor, TabCompleter {
         boolean foundActiveNPC = false;
         for (NPCManager.NPCData npcData : npcManager.getAllNPCs()) {
             if (npcData.getName().contains(npcName) || npcData.getName().equals(npcName)) {
-                sender.sendMessage("§a✓ アクティブなNPCエンティティ: " + npcData.getName());
+                sender.sendMessage("§a〇 アクティブなNPCエンティティ: " + npcData.getName());
                 sender.sendMessage("  §7タイプ: " + npcData.getNpcType());
                 sender.sendMessage("  §7座標: " + formatLocation(npcData.getLocation()));
                 sender.sendMessage("  §7エンティティID: " + npcData.getEntityId());
@@ -1020,7 +1020,7 @@ public class NPCCommand implements CommandExecutor, TabCompleter {
         }
         
         if (!foundActiveNPC) {
-            sender.sendMessage("§c✗ アクティブなNPCエンティティが見つかりません");
+            sender.sendMessage("§c× アクティブなNPCエンティティが見つかりません");
         }
         
         // 2. 取引NPCの設定確認
@@ -1050,7 +1050,7 @@ public class NPCCommand implements CommandExecutor, TabCompleter {
                 Object deletedFlag = post.get("deleted");
                 boolean isDeleted = deletedFlag != null && (Boolean) deletedFlag;
                 
-                sender.sendMessage("§e○ 取引NPC設定: " + postName);
+                sender.sendMessage("§e〇 取引NPC設定: " + postName);
                 sender.sendMessage("  §7削除フラグ: " + (isDeleted ? "§c削除済み" : "§a有効"));
                 sender.sendMessage("  §7職業: " + post.get("job"));
                 sender.sendMessage("  §7世界: " + post.get("world"));
@@ -1077,7 +1077,7 @@ public class NPCCommand implements CommandExecutor, TabCompleter {
                 Object deletedFlag = npc.get("deleted");
                 boolean isDeleted = deletedFlag != null && (Boolean) deletedFlag;
                 
-                sender.sendMessage("§e○ 銀行NPC設定: " + npcNameInConfig);
+                sender.sendMessage("§e〇 銀行NPC設定: " + npcNameInConfig);
                 sender.sendMessage("  §7削除フラグ: " + (isDeleted ? "§c削除済み" : "§a有効"));
                 sender.sendMessage("  §7世界: " + npc.get("world"));
                 sender.sendMessage("  §7座標: (" + npc.get("x") + ", " + npc.get("y") + ", " + npc.get("z") + ")");
@@ -1119,15 +1119,15 @@ public class NPCCommand implements CommandExecutor, TabCompleter {
         totalMatches = (int) (activeMatches + tradingMatches + bankMatches);
         
         if (totalMatches > 1) {
-            sender.sendMessage("§c⚠ 重複検出: " + totalMatches + "個の一致");
+            sender.sendMessage("§c※ 重複検出: " + totalMatches + "個の一致");
             sender.sendMessage("  §7アクティブNPC: " + activeMatches + "個");
             sender.sendMessage("  §7取引NPC設定: " + tradingMatches + "個");
             sender.sendMessage("  §7銀行NPC設定: " + bankMatches + "個");
             sender.sendMessage("  §e重複がある場合、予期しない動作の原因となる可能性があります");
         } else if (totalMatches == 1) {
-            sender.sendMessage("§a✓ 重複なし（1個の一致のみ）");
+            sender.sendMessage("§a〇 重複なし（1個の一致のみ）");
         } else {
-            sender.sendMessage("§c✗ 該当するNPCが見つかりません");
+            sender.sendMessage("§c× 該当するNPCが見つかりません");
         }
     }
     

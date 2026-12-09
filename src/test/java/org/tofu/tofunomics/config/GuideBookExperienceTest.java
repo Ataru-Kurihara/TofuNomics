@@ -22,8 +22,8 @@ import static org.junit.Assert.*;
  */
 public class GuideBookExperienceTest {
 
-    /** 「&8■Lv50: 59,762」形式の行から レベルと累計経験値 を取り出す */
-    private static final Pattern EXP_LINE = Pattern.compile("&8■Lv(\\d+): ([\\d,]+)\\s*$");
+    /** 「&8・Lv50: 59,762」形式の行から レベルと累計経験値 を取り出す */
+    private static final Pattern EXP_LINE = Pattern.compile("&8・Lv(\\d+): ([\\d,]+)\\s*$");
 
     private static YamlConfiguration jobsConfig;
 
@@ -52,7 +52,7 @@ public class GuideBookExperienceTest {
             List<String> pages = jobsConfig.getStringList("jobs.job_settings." + jobName + ".guide_book.pages");
 
             for (String page : pages) {
-                // 必要経験値のページだけを対象にする（報酬ページも「■Lv10: 80金塊」形式のため）
+                // 必要経験値のページだけを対象にする（報酬ページも「・Lv10: 80金塊」形式のため）
                 if (!page.contains("【必要経験値】")) {
                     continue;
                 }

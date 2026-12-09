@@ -507,18 +507,18 @@ public class MarketCommand implements CommandExecutor, TabCompleter {
     private void sendUsage(Player player) {
         player.sendMessage("§6=== マーケットコマンド ===");
         player.sendMessage("§e/market §7- マーケットGUIを開く（推奨・全操作の入口）");
-        player.sendMessage("§b▼ 売り");
+        player.sendMessage("§b» 売り");
         player.sendMessage("§e/market sell <価格> §7- 手持ちアイテムを出品");
         player.sendMessage("§e/market mylistings §7- 自分の出品を管理");
         player.sendMessage("§e/market cancel <ID> §7- 出品をキャンセルして回収");
         player.sendMessage("§e/market reclaim <ID> §7- 期限切れの出品を回収");
-        player.sendMessage("§b▼ 募集（買い注文）");
+        player.sendMessage("§b» 募集（買い注文）");
         player.sendMessage("§e/market buy <material> <個数> <価格> §7- 募集を登録（前払い）");
         player.sendMessage("§e/market requests §7- 募集一覧を開く");
         player.sendMessage("§e/market myrequests §7- 自分の募集を管理");
         player.sendMessage("§e/market cancelrequest <ID> §7- 募集をキャンセルして返金");
         player.sendMessage("§e/market reclaimrequest <ID> §7- 成立した募集のアイテムを回収");
-        player.sendMessage("§b▼ 修理・エンチャント募集");
+        player.sendMessage("§b» 修理・エンチャント募集");
         player.sendMessage("§e/market repair <報酬> §7- 手持ちの道具の修理を依頼（前払い）");
         player.sendMessage("§e/market enchant <エンチャント> <レベル> <報酬> §7- エンチャントを依頼（前払い）");
         player.sendMessage("§e/market services §7- 依頼一覧を開く（引き受け）");

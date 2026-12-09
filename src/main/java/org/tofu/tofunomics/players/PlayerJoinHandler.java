@@ -650,7 +650,7 @@ public class PlayerJoinHandler implements Listener {
                 player.sendMessage("");
                 // 資金を配らない設定のときは「特典」ではなく案内として見せる
                 player.sendMessage(ChatColor.translateAlternateColorCodes('&',
-                    bonusAmount > 0 ? "&6▬▬▬▬▬▬ 新規プレイヤー特典 ▬▬▬▬▬▬" : "&6▬▬▬▬▬▬ はじめての方へ ▬▬▬▬▬▬"));
+                    bonusAmount > 0 ? "&6―――――― 新規プレイヤー特典 ――――――" : "&6―――――― はじめての方へ ――――――"));
                 
                 for (String message : newPlayerMessages) {
                     String formattedMessage = formatMessage(message, player);
@@ -658,12 +658,12 @@ public class PlayerJoinHandler implements Listener {
                 }
                 
                 if (bonusAmount > 0) {
-                    player.sendMessage(ChatColor.GREEN + "✦ 新規プレイヤーボーナス: " + 
+                    player.sendMessage(ChatColor.GREEN + "＊ 新規プレイヤーボーナス: " + 
                                      bonusAmount + configManager.getCurrencyName() + " を獲得しました！");
                 }
                 
                 player.sendMessage(ChatColor.translateAlternateColorCodes('&', 
-                    "&6▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"));
+                    "&6――――――――――――――――――――――――――"));
             }
         }
     }
@@ -750,14 +750,14 @@ public class PlayerJoinHandler implements Listener {
         }
 
         lines.add("");
-        lines.add(ChatColor.GOLD + "▬▬▬▬▬▬ 職業を選ぼう ▬▬▬▬▬▬");
+        lines.add(ChatColor.GOLD + "―――――― 職業を選ぼう ――――――");
         lines.add(ChatColor.YELLOW + "• " + ChatColor.WHITE + "/jobs" + ChatColor.GRAY + " と入力すると、職業を選ぶ画面が開きます");
         if (starterJobDisplayNames != null && !starterJobDisplayNames.isEmpty()) {
             lines.add(ChatColor.YELLOW + "• " + ChatColor.GRAY + "最初に選べる職業: "
                     + ChatColor.AQUA + String.join(" | ", starterJobDisplayNames));
         }
         lines.add(ChatColor.RED + "• 職業は Lv50 になるまで選び直せません。" + ChatColor.GRAY + "説明を読んでから決めましょう");
-        lines.add(ChatColor.GOLD + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
+        lines.add(ChatColor.GOLD + "――――――――――――――――――――――――――");
         return lines;
     }
 

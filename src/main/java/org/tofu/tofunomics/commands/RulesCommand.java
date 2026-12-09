@@ -33,13 +33,13 @@ public class RulesCommand implements CommandExecutor {
         String rulesUrl = configManager.getRulesUrl();
         
         // ヘッダー
-        player.sendMessage("§6━━━━━━━━━━━━━━━━━━━━━━");
+        player.sendMessage("§6――――――――――――――――――――――");
         player.sendMessage("§6§l  TofuNomics サーバールール");
-        player.sendMessage("§6━━━━━━━━━━━━━━━━━━━━━━");
+        player.sendMessage("§6――――――――――――――――――――――");
         player.sendMessage("");
         
         // クリック可能なURL
-        TextComponent message = new TextComponent("§a§l➤ ルールを確認する: ");
+        TextComponent message = new TextComponent("§a§l» ルールを確認する: ");
         TextComponent urlLink = new TextComponent("§b§n" + rulesUrl);
         urlLink.setClickEvent(new ClickEvent(ClickEvent.Action.OPEN_URL, rulesUrl));
         message.addExtra(urlLink);
@@ -47,7 +47,7 @@ public class RulesCommand implements CommandExecutor {
         
         player.sendMessage("");
         player.sendMessage("§7§o※ 上記リンクをクリックしてブラウザで開いてください");
-        player.sendMessage("§6━━━━━━━━━━━━━━━━━━━━━━");
+        player.sendMessage("§6――――――――――――――――――――――");
         
         return true;
     }

@@ -151,7 +151,7 @@ public class JobStatsGUI {
             if (i == filled) {
                 sb.append("§7");
             }
-            sb.append("■");
+            sb.append("・");
         }
         sb.append(" §f").append((int) Math.round(ratio * 100)).append("%");
         return sb.toString();

@@ -69,21 +69,21 @@ public class RulesGUI implements Listener {
                 String currencySymbol = plugin.getConfig().getString("economy.currency.symbol", "G");
                 int startingBalance = plugin.getConfig().getInt("economy.starting_balance", 100);
                 
-                content.add("§e▼ 通貨システム");
+                content.add("§e» 通貨システム");
                 content.add("§f通貨: §6" + currencyName + " (" + currencySymbol + ")");
                 content.add("§f新規プレイヤーは" + startingBalance + currencySymbol + "からスタート");
                 content.add("");
-                content.add("§e▼ 銀行システム");
+                content.add("§e» 銀行システム");
                 content.add("§f・§b/balance §f- 残高確認");
                 content.add("§f・§b/deposit <金額> §f- 金塊を預ける");
                 content.add("§f・§b/withdraw <金額> §f- 金塊を引き出す");
                 content.add("§f・銀行NPC周辺でのみ取引可能");
                 content.add("");
-                content.add("§e▼ 送金");
+                content.add("§e» 送金");
                 content.add("§f・§b/pay <プレイヤー名> <金額>");
                 content.add("§f・他のプレイヤーにお金を送れます");
                 content.add("");
-                content.add("§e▼ NPCとの取引");
+                content.add("§e» NPCとの取引");
                 content.add("§f・取引NPCで物を売買できます");
                 content.add("§f・ジョブレベルで価格ボーナスあり");
                 content.add("§f・食料NPCで食べ物を購入できます");
@@ -92,7 +92,7 @@ public class RulesGUI implements Listener {
                 // ページ3: ジョブ・スキルシステム（動的生成）
                 int maxJobsPerPlayer = plugin.getConfig().getInt("jobs.general.max_jobs_per_player", 1);
                 
-                content.add("§e▼ ジョブの種類");
+                content.add("§e» ジョブの種類");
                 
                 if (plugin.getConfig().isConfigurationSection("jobs.job_settings")) {
                     Set<String> jobKeys = plugin.getConfig().getConfigurationSection("jobs.job_settings").getKeys(false);
@@ -114,7 +114,7 @@ public class RulesGUI implements Listener {
                         content.add("§f※ 同時に" + maxJobsPerPlayer + "つのジョブに就けます");
                     }
                     content.add("");
-                    content.add("§e▼ レベルアップ");
+                    content.add("§e» レベルアップ");
                     content.add("§f・ジョブ関連の作業で経験値を獲得");
                     content.add("§f・レベルが上がるとスキルを習得");
                     content.add("§f・最大レベル: " + maxLevel);
@@ -123,11 +123,11 @@ public class RulesGUI implements Listener {
                 }
                 
                 content.add("");
-                content.add("§e▼ スキル");
+                content.add("§e» スキル");
                 content.add("§f・各ジョブ専用のスキルが習得可能");
                 content.add("§f・作業効率アップや特殊能力を獲得");
                 content.add("");
-                content.add("§e▼ ジョブ変更");
+                content.add("§e» ジョブ変更");
                 content.add("§f・§b/jobs leave §fで現在のジョブを辞める");
                 content.add("§f・§b/jobs join <ジョブ名> §fで新しいジョブに就く");
                 content.add("§f・レベル50に達すると他の職業に転職できます");
@@ -198,7 +198,7 @@ public class RulesGUI implements Listener {
             // 前のページボタン
             ItemStack prevButton = createGUIItem(
                 Material.ARROW,
-                "§e◀ 前のページ",
+                "§e« 前のページ",
                 Arrays.asList("§7クリックで前のページへ")
             );
             gui.setItem(48, prevButton);
@@ -208,7 +208,7 @@ public class RulesGUI implements Listener {
             // 次のページボタン
             ItemStack nextButton = createGUIItem(
                 Material.ARROW,
-                "§e次のページ ▶",
+                "§e次のページ »",
                 Arrays.asList("§7クリックで次のページへ")
             );
             gui.setItem(50, nextButton);
@@ -219,7 +219,7 @@ public class RulesGUI implements Listener {
             // 同意するボタン
             ItemStack agreeButton = createGUIItem(
                 Material.LIME_WOOL,
-                "§a§l✔ ルールに同意する",
+                "§a§l〇 ルールに同意する",
                 Arrays.asList(
                     "§7クリックしてルールに同意し、",
                     "§7プレイを開始します"
@@ -230,7 +230,7 @@ public class RulesGUI implements Listener {
             // 同意しないボタン
             ItemStack disagreeButton = createGUIItem(
                 Material.RED_WOOL,
-                "§c§l✘ 同意しない",
+                "§c§l× 同意しない",
                 Arrays.asList(
                     "§7クリックしてGUIを閉じます",
                     "§7※ 同意するまでプレイできません"

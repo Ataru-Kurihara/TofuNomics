@@ -214,7 +214,7 @@ public class FoodGUI implements Listener {
         lore.add("§f今の個数: §a" + quantityLabel(quantityTier));
         lore.add("");
         for (int t = 0; t < QUANTITY_TIERS; t++) {
-            lore.add((t == quantityTier ? "§a▶ " : "§7  ") + quantityLabel(t));
+            lore.add((t == quantityTier ? "§a» " : "§7  ") + quantityLabel(t));
         }
         lore.add("");
         lore.add("§eクリックで切り替え");

@@ -949,13 +949,13 @@ public class JobExperienceManager implements Listener {
             String displayName = configManager.getJobDisplayName(jobName);
 
             // レベルアップメッセージ（ログとしてチャットにも残す）
-            player.sendMessage(ChatColor.GOLD + "★ レベルアップ！ " +
+            player.sendMessage(ChatColor.GOLD + "＊ レベルアップ！ " +
                 displayName + " レベル " + newLevel + " に到達！");
 
             // Title演出（画面中央に大きく表示）
             if (configManager.isLevelUpTitleEnabled()) {
                 notificationManager.sendTitle(player,
-                    "&6&l★ LEVEL UP ★",
+                    "&6&l＊ LEVEL UP ＊",
                     "&e" + displayName + " &fLv." + newLevel,
                     10, 50, 20);
             }
@@ -975,11 +975,11 @@ public class JobExperienceManager implements Listener {
             // ここに到達するのは上限に「到達した瞬間」のみ。到達後の経験値取得では
             // ループ先頭の上限判定で break するため、演出は再生されない。
             if (newLevel >= maxLevel) {
-                player.sendMessage(ChatColor.LIGHT_PURPLE + "★ おめでとうございます！ " +
+                player.sendMessage(ChatColor.LIGHT_PURPLE + "＊ おめでとうございます！ " +
                     displayName + " の最大レベルに到達しました！");
                 if (configManager.isLevelUpTitleEnabled()) {
                     notificationManager.sendTitle(player,
-                        "&d&l★ MAX LEVEL ★",
+                        "&d&l＊ MAX LEVEL ＊",
                         "&d" + displayName + " &f最大レベル到達！",
                         10, 60, 20);
                 }

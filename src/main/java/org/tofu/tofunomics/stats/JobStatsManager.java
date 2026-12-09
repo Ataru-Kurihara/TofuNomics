@@ -49,14 +49,14 @@ public class JobStatsManager {
             return;
         }
         
-        player.sendMessage(ChatColor.GOLD + "▬▬▬▬▬▬▬▬▬▬▬ 職業統計 ▬▬▬▬▬▬▬▬▬▬▬");
+        player.sendMessage(ChatColor.GOLD + "――――――――――― 職業統計 ―――――――――――");
         
         for (PlayerJob playerJob : playerJobs) {
             String jobName = getJobNameById(playerJob.getJobId());
             showSingleJobStats(player, playerJob, jobName, false);
         }
         
-        player.sendMessage(ChatColor.GOLD + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
+        player.sendMessage(ChatColor.GOLD + "―――――――――――――――――――――――――――――");
     }
     
     /**
@@ -71,12 +71,12 @@ public class JobStatsManager {
             return;
         }
         
-        player.sendMessage(ChatColor.GOLD + "▬▬▬▬▬▬ " + 
-            configManager.getJobDisplayName(jobName) + " 統計 ▬▬▬▬▬▬");
+        player.sendMessage(ChatColor.GOLD + "―――――― " + 
+            configManager.getJobDisplayName(jobName) + " 統計 ――――――");
         
         showSingleJobStats(player, playerJob, jobName, true);
         
-        player.sendMessage(ChatColor.GOLD + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
+        player.sendMessage(ChatColor.GOLD + "―――――――――――――――――――――――――――――");
     }
     
     /**
@@ -255,9 +255,9 @@ public class JobStatsManager {
         
         for (int i = 0; i < totalBars; i++) {
             if (i < filledBars) {
-                progressBar.append("█");
+                progressBar.append("|");
             } else {
-                progressBar.append(ChatColor.GRAY).append("░");
+                progressBar.append(ChatColor.GRAY).append("|");
             }
         }
         
@@ -289,7 +289,7 @@ public class JobStatsManager {
         }
         
         String displayName = configManager.getJobDisplayName(jobName);
-        player.sendMessage(ChatColor.GOLD + "▬▬▬▬▬ " + displayName + " ランキング TOP " + limit + " ▬▬▬▬▬");
+        player.sendMessage(ChatColor.GOLD + "――――― " + displayName + " ランキング TOP " + limit + " ―――――");
         
         for (int i = 0; i < topPlayers.size(); i++) {
             PlayerJob playerJob = topPlayers.get(i);
@@ -304,7 +304,7 @@ public class JobStatsManager {
                 decimalFormat.format(playerJob.getExperience())));
         }
         
-        player.sendMessage(ChatColor.GOLD + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
+        player.sendMessage(ChatColor.GOLD + "―――――――――――――――――――――――――――――");
     }
     
     /**

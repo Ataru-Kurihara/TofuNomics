@@ -289,12 +289,12 @@ public class ScoreboardManager implements Listener {
             
             // 時刻表示
             if (showCurrentTime) {
-                lines.add(ChatColor.AQUA + "⏰ 時刻: " + ChatColor.WHITE + currentTimeText);
+                lines.add(ChatColor.AQUA + "時刻: " + ChatColor.WHITE + currentTimeText);
             }
             
             // 取引時間表示
             if (showTradingHours && !tradingStatusText.isEmpty()) {
-                lines.add(ChatColor.GOLD + "💼 取引: " + tradingStatusText);
+                lines.add(ChatColor.GOLD + "取引: " + tradingStatusText);
             }
 
             // 中心都市の距離・方角表示
@@ -384,21 +384,21 @@ public class ScoreboardManager implements Listener {
         double dz = configManager.getSpawnZ() - player.getLocation().getZ();
         long distance = Math.round(Math.sqrt(dx * dx + dz * dz));
         String direction = getCompassDirection(dx, dz);
-        return ChatColor.LIGHT_PURPLE + "🏛 中心都市: "
+        return ChatColor.LIGHT_PURPLE + "中心都市: "
              + ChatColor.WHITE + distance + "m " + direction;
     }
 
     /**
-     * dx, dz から8方位（矢印＋名称）を算出
+     * dx, dz から8方位の名称を算出
      * Minecraft座標系: +X=東, -X=西, +Z=南, -Z=北
      */
     private String getCompassDirection(double dx, double dz) {
         // 北を0とした時計回りの角度（度）
         double angle = Math.toDegrees(Math.atan2(dx, -dz));
         int index = (int) Math.round(angle / 45.0) & 7;
-        String[] arrows = {"↑", "↗", "→", "↘", "↓", "↙", "←", "↖"};
+        // 矢印（↑ など）は統合版で四角に×になるので、方角の名前だけにする（2026-12-09）
         String[] names  = {"北", "北東", "東", "南東", "南", "南西", "西", "北西"};
-        return arrows[index] + names[index];
+        return names[index];
     }
 
     /**

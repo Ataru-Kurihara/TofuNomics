@@ -135,19 +135,19 @@ public class BreedingEventHandler {
         long time = player.getWorld().getTime();
         if (time > 12000 && time < 24000) { // 夜間
             bonusMultiplier *= 1.2;
-            player.sendMessage(ChatColor.DARK_BLUE + "✦ 夜間繁殖ボーナス！(+20%)");
+            player.sendMessage(ChatColor.DARK_BLUE + "＊ 夜間繁殖ボーナス！(+20%)");
         }
         
         // 雨天ボーナス
         if (player.getWorld().hasStorm()) {
             bonusMultiplier *= 1.15;
-            player.sendMessage(ChatColor.AQUA + "✦ 雨天繁殖ボーナス！(+15%)");
+            player.sendMessage(ChatColor.AQUA + "＊ 雨天繁殖ボーナス！(+15%)");
         }
         
         // 希少動物ボーナス
         if (isRareAnimal(entityType)) {
             bonusMultiplier *= 1.5;
-            player.sendMessage(ChatColor.GOLD + "✦ 希少動物繁殖ボーナス！(+50%)");
+            player.sendMessage(ChatColor.GOLD + "＊ 希少動物繁殖ボーナス！(+50%)");
         }
         
         // 連続繁殖ボーナス（プレイヤーのメタデータで管理）
@@ -156,7 +156,7 @@ public class BreedingEventHandler {
             if (streak >= 5) {
                 double streakBonus = Math.min(streak * 0.05, 0.5); // 最大50%
                 bonusMultiplier *= (1.0 + streakBonus);
-                player.sendMessage(ChatColor.YELLOW + "✦ 連続繁殖ボーナス！(+" + 
+                player.sendMessage(ChatColor.YELLOW + "＊ 連続繁殖ボーナス！(+" + 
                                  String.format("%.0f", streakBonus * 100) + "%)");
             }
         }
@@ -189,7 +189,7 @@ public class BreedingEventHandler {
         // レベル15以上：双子の奇跡
         if (level >= 15 && Math.random() < 0.1) { // 10%の確率
             spawnTwin(player, child);
-            player.sendMessage(ChatColor.GOLD + "✦ 双子の奇跡！もう1匹生まれました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 双子の奇跡！もう1匹生まれました！");
         }
         
         // レベル30以上：成長促進
@@ -199,7 +199,7 @@ public class BreedingEventHandler {
             } else {
                 child.setAge(child.getAge() + 1200); // 成長を早める
             }
-            player.sendMessage(ChatColor.GREEN + "✦ 成長促進！動物の成長が早まりました！");
+            player.sendMessage(ChatColor.GREEN + "＊ 成長促進！動物の成長が早まりました！");
         }
         
         // レベル50以上：品種改良
@@ -207,7 +207,7 @@ public class BreedingEventHandler {
             // 動物に特殊なメタデータを付与（改良品種）
             child.setCustomName(ChatColor.GOLD + "改良品種の" + child.getType().name().toLowerCase());
             child.setCustomNameVisible(true);
-            player.sendMessage(ChatColor.GOLD + "✦ 品種改良成功！品質の高い動物が生まれました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 品種改良成功！品質の高い動物が生まれました！");
         }
     }
     

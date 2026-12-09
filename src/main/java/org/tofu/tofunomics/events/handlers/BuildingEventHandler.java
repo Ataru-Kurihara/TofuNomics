@@ -250,7 +250,7 @@ public class BuildingEventHandler {
             // ブロックを設置する際にスタミナ（満腹度）を回復
             int currentFood = player.getFoodLevel();
             player.setFoodLevel(Math.min(20, currentFood + 1));
-            player.sendMessage(ChatColor.GREEN + "✦ 効率建築！建築によりスタミナが回復しました！");
+            player.sendMessage(ChatColor.GREEN + "＊ 効率建築！建築によりスタミナが回復しました！");
         }
         
         // レベル30以上：材料節約
@@ -262,21 +262,21 @@ public class BuildingEventHandler {
             } else {
                 player.getWorld().dropItem(location, item);
             }
-            player.sendMessage(ChatColor.GOLD + "✦ 材料節約！材料が1個返却されました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 材料節約！材料が1個返却されました！");
         }
         
         // レベル50以上：建築の達人
         if (level >= 50 && Math.random() < 0.05) { // 5%の確率
             // 周囲に同じブロックを自動配置
             autoPlaceBlocks(player, location, material);
-            player.sendMessage(ChatColor.GOLD + "✦ 建築の達人！周囲にブロックが自動配置されました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 建築の達人！周囲にブロックが自動配置されました！");
         }
         
         // レベル75以上：建築家の直感
         if (level >= 75 && Math.random() < 0.03) { // 3%の確率
             // プレイヤーに建築に有用な追加材料を付与
             giveBuilderBonus(player, material);
-            player.sendMessage(ChatColor.GOLD + "✦ 建築家の直感！追加材料を発見しました！");
+            player.sendMessage(ChatColor.GOLD + "＊ 建築家の直感！追加材料を発見しました！");
         }
     }
     

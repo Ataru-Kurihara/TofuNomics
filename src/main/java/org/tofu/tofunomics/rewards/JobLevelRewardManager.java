@@ -113,12 +113,12 @@ public class JobLevelRewardManager {
     }
 
     private void sendLevelUpRewardMessage(Player player, String jobName, int level, double amount) {
-        player.sendMessage(ChatColor.LIGHT_PURPLE + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
-        player.sendMessage(ChatColor.GOLD + "★ " + configManager.getJobDisplayName(jobName) +
-                          " レベル " + level + " 達成報酬 ★");
+        player.sendMessage(ChatColor.LIGHT_PURPLE + "――――――――――――――――――――――――――――――");
+        player.sendMessage(ChatColor.GOLD + "＊ " + configManager.getJobDisplayName(jobName) +
+                          " レベル " + level + " 達成報酬 ＊");
         player.sendMessage(ChatColor.GREEN + "報酬: " + formatAmount(amount) + " " +
                           configManager.getCurrencySymbol());
-        player.sendMessage(ChatColor.LIGHT_PURPLE + "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
+        player.sendMessage(ChatColor.LIGHT_PURPLE + "――――――――――――――――――――――――――――――");
     }
 
     private String formatAmount(double amount) {
